@@ -46,3 +46,4 @@ You're tasked with designing a real-time news subscription service for a media c
 </ul>
 
 <h3>UML Class Diagram:</h3>
+<img width="2985" height="1873" alt="NSS_UML" src="https://github.com/user-attachments/assets/c87f7919-974e-401e-9e0e-457aeee2850a" />
